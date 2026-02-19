@@ -1,0 +1,6 @@
+[submodule "UserService-slotBooking"]
+	path = UserService-slotBooking
+	url = https://github.com/shivamdeshwal14/UserService-slotBooking
+[submodule "RoasterService-slotBooking"]
+	path = RoasterService-slotBooking
+	url = https://github.com/shivamdeshwal14/RoasterService-slotBooking
